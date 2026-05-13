@@ -13,7 +13,7 @@ interface Toast {
 }
 
 // ── Constants ──────────────────────────────────────────────────────────────
-const API_URL = "http://localhost:8000";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 const USER_ID = "demo-user";
 
 const MEAL_OPTIONS = [
